@@ -1,0 +1,7 @@
+public class prog2
+{
+  public static void main(string [] args)
+  {
+    byte num= 208;
+  }
+}
